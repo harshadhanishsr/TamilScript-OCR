@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #FAF7F2;
+  --color-foreground: #1A0F0A;
+  --color-accent: #D4750A;
+  --color-success: #2D6A4F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: 'IBM Plex Sans', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.font-tamil {
+  font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+.font-heading {
+  font-family: 'Crimson Pro', serif;
+}
+
+/* Editable cell styles */
+.editable-cell {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 2px 4px;
+  transition: background 0.15s;
+  min-height: 24px;
+  display: inline-block;
+  width: 100%;
+}
+
+.editable-cell:hover {
+  background: rgba(212, 117, 10, 0.08);
+}
+
+.editable-cell input {
+  border: none;
+  outline: none;
+  background: white;
+  border: 1.5px solid var(--color-accent);
+  border-radius: 4px;
+  padding: 2px 6px;
+  width: 100%;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1ede8; }
+::-webkit-scrollbar-thumb { background: #c4a882; border-radius: 3px; }
+
+/* Table */
+.review-table th {
+  background: #F0EAE0;
+  font-weight: 600;
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #5C3D2E;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  border-bottom: 2px solid #D4C4B0;
+}
+
+.review-table th:hover {
+  background: #E8DFD3;
+}
+
+.review-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #EDE4D8;
+  vertical-align: middle;
+  font-size: 0.875rem;
+}
+
+.review-table tr:hover td {
+  background: #FDF5EC;
+}
+
+.review-table tr.low-confidence td {
+  background: #FFF8F5;
+}
